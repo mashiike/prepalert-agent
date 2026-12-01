@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.1.1](https://github.com/mashiike/prepalert-agent/compare/v0.1.0...v0.1.1) - 2026-12-01
+
+- chore(deps): Bump Songmu/tagpr from 1.20.1 to 1.20.2 by @dependabot[bot] in https://github.com/mashiike/prepalert-agent/pull/29
+- chore(deps): Bump docker/setup-buildx-action from 4.2.0 to 4.3.0 by @dependabot[bot] in https://github.com/mashiike/prepalert-agent/pull/28
+- chore(deps): Bump actions/checkout from 7.0.0 to 7.0.1 by @dependabot[bot] in https://github.com/mashiike/prepalert-agent/pull/27
+- chore(deps): Bump docker/login-action from 4.4.0 to 4.6.0 by @dependabot[bot] in https://github.com/mashiike/prepalert-agent/pull/26
+
 ## [v0.1.0](https://github.com/mashiike/prepalert-agent/compare/v0.0.2...v0.1.0) - 2026-08-04
 
 - fix: bundle native claude CLI binary for compiled release/container/lambda binaries by @mashiike in https://github.com/mashiike/prepalert-agent/pull/23
